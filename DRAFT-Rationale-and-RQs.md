@@ -6,13 +6,13 @@ Information and communication perspectives provide another lens to analyze gover
  - (OPTION A) can provide best practices and alternative frames for additional academic research and theory-building.
  - (OPTION B) can lay groundwork for study of anti-hierarchical, anti-professional organizing, which has an interesting relationship to the formalizing tendencies of information systems. 
 
-'''
+```
 Very much like the direction of this, and in particular taking a route to explore Option B. We can qualify 
 the review as setting aside some already covered topics in contemporary information studies - such as cooperatives 
 and instead focus specifically on what is identified as mutual aid contemporaneously. 
 ```
 
 2.First draft of RQs: 
- - RQ1 - What are the information practices of mutual aid organizations? And, how have these practices evolved alongside, in oppsoition to, or through ICTs? 
- - RQ2 - What are the themes of technology (ICT) as it relates to mutual aid? (Not sure I follow - this relates to the formalizing tendency described above?) 
- - RQ3 - Mutual Aid and Academic Partnerships (discuss in person) – I suggest removal or switch to different project. Most academic partnerships would fall under ‘charity’ model as mutual aid defines it. [Yes - Agree... and above is actually probably enough - in fact one of the conclusions I imagine us coming to is that an ethics of mutual aid adjacent research is not well established and should be) 
+ - RQ1 - What are the information practices of mutual aid organizations? `And, how have these practices evolved alongside, in opposition to, or through ICTs?` 
+ - RQ2 - What are the themes of technology (ICT) as it relates to mutual aid? `(Not sure I follow - this relates to the formalizing tendency described above?)` 
+ - RQ3 - Mutual Aid and Academic Partnerships (discuss in person) – I suggest removal or switch to different project. Most academic partnerships would fall under ‘charity’ model as mutual aid defines it. `Yes - Agree... and above is actually probably enough - in fact one of the conclusions I imagine us coming to is that an ethics of mutual aid adjacent research is not well established and should be` 
