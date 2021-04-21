@@ -1,3 +1,17 @@
+**04.21.2021 Draft:**
+
+Rationale: 
+
+As 2020 progressed, mutual aid rapidly popularized as a frame and organizing structure for communities to organize and provide assistance independent from the State during the COVID-19 health and economic crisis, as well as the black lives matter protests. This mutual aid approach, grounded in anarchist theory but heavily practice-oriented – puts itself in opposition to the bureaucratic and hierarchical approaches to assistance, which it frames as ‘charity’. Instead, mutual aid emphasizes solidarity, equity, and autonomy. The affordances of sociotechnical arrangements incentivize formalization and structure in organizations, as has been noted in information studies research on cooperatives (NOTE: CONFIRM? Also some readings would be helpful - DK). Analyzing information behavior and technology use in mutual aid groups, which explicitly critique mainstream bureaucratic structures, provides a useful lens to study tensions in information system adoption and behavior.
+
+RQs:
+ - What are the information and technology practices of mutual aid organizations? 
+ - How do these organizations navigate anti-hierarchical and anti-bureaucratic ethos in their information and technology practices?
+
+**OLD VERSIONS**
+
+04.14.2021 Rationale and RQ Draft:
+
 1.	First draft of rationale:
 
 As 2020 progressed, mutual aid rapidly popularized as a frame and organizing structure for communities to organize and provide assistance independent from the State during the COVID-19 health and economic crisis, as well as the black lives matter protests. This mutual aid approach, grounded in anarchist theory but heavily practice-oriented – puts itself in opposition to the bureaucratic and hierarchical approaches to providing assistance, which it frames as ‘charity’. Instead, mutual aid emphasizes solidarity, equity, and autonomy.
