@@ -6,10 +6,7 @@ As 2020 progressed, mutual aid rapidly popularized as a frame and organizing str
 
 RQs:
  - What are the information and technology practices of mutual aid organizations? 
- - How do these organizations navigate anti-hierarchical and anti-bureaucratic ethos in their information and technology practices?
-
-Mutual Aid working definition: 
- - Locally-organized groups focusing on material assistance or service provision. This excludes government arrangements, utility companies, voting drives and protest networks NOT also involved in material assistance, and self-help groups such as AA. This definition is a little bit fuzzy at the 'food bank' level, but serves as a helpful heuristic. In addition - we also exclude historical research on mutual aid societies of the late 19th and early 20th century. 
+ - How do these organizations navigate anti-hierarchical and anti-bureaucratic ethos in their information and technology practices? 
 
 **OLD VERSIONS**
 
